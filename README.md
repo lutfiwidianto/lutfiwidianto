@@ -38,7 +38,7 @@ I design and build **production networking tools, embedded OpenWrt packages, VPN
 | :--- | :--- | :--- |
 | [**luci-app-remote-pro**](https://github.com/lutfiwidianto/luci-app-remote-pro) | `Go` · `OpenWrt` · `LuCI` | Encrypted **Tailscale VPN** & **Remote Public HTTPS** for OpenWrt (`aarch64`). Features 9-language UI, unified 1–60m watchdog, and offline ECDSA license caching. **[Try Live Demo](https://open.wrtku.my.id/cgi-bin/luci/)** (`guest` / `viewer`) |
 | [**luci-app-modem-center-pro**](https://github.com/lutfiwidianto/luci-app-modem-center-pro) | `OpenWrt` · `LuCI` · `Shell` | Cellular modem & 4G/5G management suite for OpenWrt (`aarch64_generic`). |
-| [**SimpleXray**](https://github.com/lutfiwidianto/SimpleXray) | `Kotlin` · `Android` | Stable and lightweight Android proxy client powered by **Xray-core**. |
+| [**x-finder-releases**](https://github.com/lutfiwidianto/x-finder-releases) | `Client` · `OTA` | Release & auto-update distribution hub for X-Finder client builds. |
 | [**aegis-releases**](https://github.com/lutfiwidianto/aegis-releases) | `Android` · `OTA` | Public release & OTA update hub for Aegis Remote Android and client tools. |
 | [**whatsapp-desktop-releases**](https://github.com/lutfiwidianto/whatsapp-desktop-releases) | `JavaScript` · `Desktop` | Desktop client distribution with automated release packaging and auto-updates. |
 
